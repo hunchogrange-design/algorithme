@@ -1,0 +1,47 @@
+Algorithme: Analyse_phrase
+variable*:longeueur, mots,voyelles: entier
+        car: caractere
+        debut
+//Initialisation des compteurs
+        longeueur <-0
+        mots <- 0 
+        voyelles <-0
+        // Determination de la longeuer
+        Tant que (car !='.') Faire
+            
+            longeueur <- longeueur + 1
+
+           //  Determination DU nombre de mots
+
+si (car = '') ALORS
+
+        mots <- mots + 1
+
+        FinsI
+
+//Determination du nombre de voyelle
+
+        Si (car= 'a ' ou car 'o' ou car= 'e' ou car 'u' ou car= 'i'ou car= 'A' ou car "O" ou car ='U' ) Alors
+            
+        voyelles <- voyelles + 1
+
+
+        FinsI
+
+// lecture du derniere caractere
+
+lire (car)
+
+// Affichage des resultats 
+
+ecrire (" la longeueur ")
+
+ecrire("la longueuer est",longeuer)
+ecrire("le nnombre de mot est ", mot)
+ecrire ("le nombre de voyelle est" , voyelle)
+
+
+FinFaire
+
+
+Fin
