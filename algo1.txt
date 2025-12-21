@@ -1,0 +1,80 @@
+// ecrire un algoritme qui permet de calculer le perimetre du carré
+Algorithme: perimetre_carré
+variable: coté,perimetre: entier
+debut
+
+ecrire("Saisir la longeur du coté du carré")
+lire(coté)
+perimetre<- coté* 4
+ecrire("la multiplication de coté* 4 est":perimetre)
+Fin
+
+
+// ecrire un algorithe qui permet de calculer la surface du rectangle
+Algorithme :calcule__de__la surface-du-rectangle
+variable: longeur , largeur ,surface : reel
+debut
+ecrire("saisir la longeur du rectangle")
+lire (longeur)
+ecrire("sasir la largeur du rectangle")
+lire (largeur)
+surface <- longeur * largeur
+ecrire("la surface du rectangle est:"surface)
+
+
+Fin
+
+
+// ecrire un algorithme qui permet de verifier si un nombre est paire ou impair
+
+Algorithme:verifier_Nombre_pair_ou_impair
+variable:Nombre:entier
+debut
+ecrire("saisir le nombre entier de ton choix")
+lire(Nombre)
+
+si  (Nombre % 2 = 0 ) ALORS
+
+
+    ecrire("ce nombre pair")
+
+    Sinon 
+      ecrire (ce nombre est impair)
+        
+    FinsI
+
+    Fin
+
+// ecrire un algorithme qui permet de verifier si un nombre est positif ou negatif
+Algorithme: verifier_Nombre_positif_ou_negatif
+variable : variable: nombre: entier
+debut
+ecrire("saisir le nombre entier de ton choix")
+lire(nombre)
+
+si
+
+
+
+
+
+
+
+
+// ecrire un algorithme qui permet d'afficher mon prenom 10fois
+algorithe: ecrire_mon_prenom_10_fois_
+variable: p : entier
+debut
+p <- 1
+
+ Tant que (p <= 10) Faire
+    ecrire(MASSAMBA)
+    P <- p + 1
+
+ FinFaire
+
+
+
+
+Fin
+

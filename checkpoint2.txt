@@ -1,0 +1,195 @@
+Fonction sommeDistinct(pa : type) : retourne typeretour
+Début
+    
+   somme + 0
+
+    // ajouter les elem de ensemble 1  absents ensemble 2
+    
+    Pour (chaque elem dans ensemble 1) Faire
+        SI (elem non dans ensemble 2) ALORS
+
+        somme <- somme + elem 
+
+        FinsI
+
+
+    FinFaire
+    
+// ajouter les elem de l ensemble2 absents dans ensemble1
+
+Pour (chaque elem dans ensemble2 )Faire
+
+    SI (elem non dans ensemble1) ALORS
+ 
+somme <- somme + elem
+
+
+
+FinsI
+
+FinFaire
+
+
+
+retourne somme
+
+
+
+    retourne
+Fin
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+
+// iplementation de notre procedure
+
+procedure dot_product(v1,v2, ps ,n: reel)
+
+debut
+
+        ps=0
+ 
+        POUR ( i allant de n) Faire
+
+        ps<-ps + v1 [i]* v2 [i]
+
+        FinFaire
+
+Fin
+
+
+// algorithme verification orthogonalité de vecteur 
+
+Algorithme : orthogonalité_procédure
+variable v1, v2,ps,n:reel
+debut
+     ecrire ("veillez saisir n paire de vecteur")
+lire(n)
+
+Pour (i allant de n)Faire
+    lire (v1)
+    lire (v2)
+    // appelle de la procedure dot_product
+
+  Appeler dot_product (v1,v2,ps,n)
+
+     // verification de l'orthogonalité 
+     si ps = 0
+        
+        ecrire("lees deux vecteurs sont des vecteurs orthogonaux")
+
+    sinon
+   
+        ecrire ("les deux vecteurs ne sont pas orthogonaux")
+
+    FinsI
+
+FinFaire
+
+FIN 
+
+// implementation de notre fonction
+fonction dot_product(v1,v2, ps ,n: reel)
+
+debut
+
+        ps=0
+ 
+        POUR ( i allant de n) Faire
+
+        ps<-ps + v1 [i]* v2 [i]
+
+        FinFaire
+   retourne ps
+Fin
+
+
+// algorithme verification orthogonalité de vecteur 
+/ iplementation de notre procedure
+
+procedure dot_product(v1,v2, ps ,n: reel)
+
+debut
+
+        ps=0
+ 
+        POUR ( i allant de n) Faire
+
+        ps<-ps + v1 [i]* v2 [i]
+
+        FinFaire
+
+Fin
+
+
+// algorithme verification orthogonalité de vecteur 
+
+Algorithme : orthogonalité_procédure
+variable v1, v2,ps,n:reel
+debut
+     ecrire ("veillez saisir n paire de vecteur")
+lire(n)
+
+Pour (i allant de n)Faire
+    lire (v1)
+    lire (v2)
+    // appelle de la procedure dot_product*
+
+   Appeler dot_product (v1,v2,ps,n)
+
+// verification de l'orthogonalité 
+     si ps = 0
+
+        ecrire("lees deux vecteurs sont des vecteurs orthogonaux")
+
+
+    sinon
+
+         ecrire ("les deux vecteurs ne sont pas orthogonaux")
+
+    FinsI
+
+FinFaire
+
+Fin
+
+
+// verification de notrre fonction
+
+algorithme : orthogonalité_fonction
+variable : v1,v2,ps,n:reel
+
+debut
+ecrire ("veillez saisir n paire de vecteur")
+lire(n)
+
+Pour (i allant de n)Faire
+
+    lire (v1)
+    lire (v2)
+
+
+    // appelle de la procedure dot_product
+
+  Appeler dot_product (v1,v2,ps,n)
+     
+// verification de l'orthogonalité 
+     si ps = 0
+
+         ecrire("lees deux vecteurs sont des vecteurs orthogonaux")
+
+    sinon
+
+          ecrire ("les deux vecteurs ne sont pas orthogonaux")
+
+    FinsI
+
+FinFaire
+
+
+
+Fin
+
